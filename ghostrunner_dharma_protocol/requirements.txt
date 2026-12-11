@@ -1,0 +1,5 @@
+pygame-ce>=2.5
+moderngl>=5.10
+numpy>=1.26
+PyGLM>=2.7
+pygltflib>=1.16
